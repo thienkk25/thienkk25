@@ -83,8 +83,14 @@
     <td align="left">Laravel &amp; PHP · PostgreSQL / MySQL · Firebase · Supabase</td>
   </tr>
   <tr>
-    <td align="right"><b>🧭&nbsp; Current voyage</b></td>
-    <td align="left"><b><a href="https://zyqelvona.vercel.app">Zyqelvona</a></b> — a financial markets platform<br/><sub>Next.js web client, data layer and UI built end to end</sub></td>
+    <td align="right"><b>🧭&nbsp; Current voyages</b></td>
+    <td align="left">
+      <b><a href="https://zyqelvona.vercel.app">Zyqelvona</a></b> — a financial markets platform<br/>
+      <sub>Next.js web client, data layer and UI built end to end</sub>
+      <br/><br/>
+      <b><a href="https://nuvique.thien789987.workers.dev/">Nuvique</a></b> — private media tools in the browser<br/>
+      <sub>React &amp; Vite on Cloudflare Workers — nothing ever gets uploaded</sub>
+    </td>
   </tr>
   <tr>
     <td align="right"><b>🏗️&nbsp; Combat philosophy</b></td>
@@ -162,9 +168,15 @@
 
 <br/><br/>
 
-#### 🎨 &nbsp;Frontend — *markup, styling &amp; design handoff*
+#### 🎨 &nbsp;Frontend — *components, styling &amp; design handoff*
 
 <img src="https://img.shields.io/badge/JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="28" alt="JavaScript" />&nbsp;
+<img src="https://img.shields.io/badge/React-1a1a1a?style=for-the-badge&logo=react&logoColor=61DAFB" height="28" alt="React" />&nbsp;
+<img src="https://img.shields.io/badge/Vite-1a1a1a?style=for-the-badge&logo=vite&logoColor=646CFF" height="28" alt="Vite" />&nbsp;
+<img src="https://img.shields.io/badge/Tailwind_CSS-1a1a1a?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" height="28" alt="Tailwind CSS" />
+
+<br/>
+
 <img src="https://img.shields.io/badge/HTML5-1a1a1a?style=for-the-badge&logo=html5&logoColor=E34F26" height="28" alt="HTML5" />&nbsp;
 <img src="https://img.shields.io/badge/CSS3-1a1a1a?style=for-the-badge&logo=css3&logoColor=1572B6" height="28" alt="CSS3" />&nbsp;
 <img src="https://img.shields.io/badge/Figma-1a1a1a?style=for-the-badge&logo=figma&logoColor=F24E1E" height="28" alt="Figma" />
@@ -285,7 +297,7 @@
 
 <table align="center">
   <tr>
-    <td width="305" align="center" valign="top">
+    <td width="250" align="center" valign="top">
       <a href="https://zyqelvona.vercel.app">
         <img src="https://img.shields.io/badge/💎_Zyqelvona-D4AF37?style=for-the-badge&labelColor=1a1a1a" height="30" alt="Zyqelvona" />
       </a>
@@ -293,9 +305,9 @@
       <b>Financial markets platform</b>
       <br/>
       <sub>
-        A platform for following the markets —<br/>
-        interface, data layer and web client<br/>
-        designed and built end to end.
+        A platform for following the<br/>
+        markets — interface, data layer<br/>
+        and web client, built end to end.
       </sub>
       <br/><br/>
       <sub>
@@ -304,7 +316,28 @@
         <img src="https://img.shields.io/badge/Vercel-1a1a1a?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
       </sub>
     </td>
-    <td width="305" align="center" valign="top">
+    <td width="250" align="center" valign="top">
+      <a href="https://nuvique.thien789987.workers.dev/">
+        <img src="https://img.shields.io/badge/🧰_Nuvique-2F2410?style=for-the-badge&labelColor=1a1a1a" height="30" alt="Nuvique" />
+      </a>
+      <br/><br/>
+      <b>Private tools, in your browser</b>
+      <br/>
+      <sub>
+        Compress images and video today —<br/>
+        with hashing, encoding, tokens and<br/>
+        generators on the way. Every tool<br/>
+        runs on your device: free, no<br/>
+        account, nothing uploaded.
+      </sub>
+      <br/><br/>
+      <sub>
+        <img src="https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-1a1a1a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+        <img src="https://img.shields.io/badge/Workers-1a1a1a?style=flat-square&logo=cloudflareworkers&logoColor=F38020" alt="Cloudflare Workers" />
+      </sub>
+    </td>
+    <td width="250" align="center" valign="top">
       <a href="https://software-company-website.pages.dev">
         <img src="https://img.shields.io/badge/🏝️_TN_Studio-8B0000?style=for-the-badge&labelColor=1a1a1a" height="30" alt="TN Studio" />
       </a>
@@ -312,8 +345,8 @@
       <b>Software studio website</b>
       <br/>
       <sub>
-        The storefront for my client work —<br/>
-        services, work and contact in one place,<br/>
+        The storefront for my client work<br/>
+        — services, work and contact,<br/>
         served fast from the edge.
       </sub>
       <br/><br/>
